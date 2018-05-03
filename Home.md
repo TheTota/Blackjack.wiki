@@ -1,3 +1,5 @@
-Welcome to the Blackjack game wiki!
+Welcome to the Blackjack game wiki
 
-_add screenshots_
+[Check the game design document](https://github.com/TheTota/Blackjack/wiki/Game-Design-Document)
+
+_add screenshots here_
